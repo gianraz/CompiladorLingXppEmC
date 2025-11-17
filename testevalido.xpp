@@ -1,0 +1,71 @@
+/*
+ * teste testes testsetset testsetes
+ */
+class Veiculo
+{
+    int velocidade;
+
+    constructor() {
+        velocidade = 0;
+    }
+
+    int getVelocidade() {
+        return velocidade;
+    }
+}
+
+class Carro extends Veiculo
+{
+    string modelo;
+    int arrayDeMarchas;
+
+    constructor(string m) {
+        super();
+        modelo = m;
+        arrayDeMarchas = int[6]; // Alocacao de array (Regra 35)
+    }
+
+    int acelerar() {
+        int i;
+        int maxVel;
+        
+        print "Digite a velocidade maxima:";
+        read maxVel; // Teste de 'read'
+
+        for (i = 0; i < maxVel; i = i + 10) {
+            velocidade = i;
+            
+            if (i == 50) {
+                print "velocidade media";
+            }
+            
+            if (i == 100) {
+                print "velocidade alta, saindo...";
+                break; // Teste de 'break'
+            }
+        }
+        return velocidade;
+    }
+}
+
+class Simulador 
+{
+    int main() {
+        Carro meuCarro;
+        int velFinal;
+        
+        // Teste de declaracao de variavel (ID ID;)
+        Simulador s; 
+        
+        // Teste de alocacao (new)
+        meuCarro = new Carro("MeuCarro"); 
+        
+        // Teste de LValue complexo (chamada de metodo)
+        velFinal = meuCarro.acelerar(); 
+        
+        print "Velocidade final atingida:";
+        print velFinal;
+        
+        return 0;
+    }
+}

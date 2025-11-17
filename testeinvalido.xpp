@@ -1,0 +1,26 @@
+/*
+ * testestestsetes testsetes 
+ */
+class ErroElse
+{
+    int main() {
+        int x;
+        x = 10;
+        
+        if (x > 5) {
+            print "maior que 5";
+        }
+        
+        // Um statement valido no meio
+        x = 20; 
+        
+        // ERRO AQUI!
+        // Este 'else' nao tem um 'if' anterior
+        // para se conectar.
+        else { 
+            print "menor que 5";
+        }
+        
+        return 0;
+    }
+}
